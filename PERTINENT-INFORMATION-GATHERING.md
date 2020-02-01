@@ -1,6 +1,8 @@
 **1.TAPE DISPENSER:**
        A tape dispenser is an object that holds a roll of tape and has a mechanism at one end to shear the tape. Dispensers vary widely based on the tape they dispense. Abundant and most common, clear tape dispensers (like those used in an office or at home) are commonly made of plastic, and may be disposable. Other dispensers are stationary and may have sophisticated features to control tape usage and improve. 
 
+![](https://www.google.com/imgres?imgurl=https%3A%2F%2F3.imimg.com%2Fdata3%2FJN%2FES%2FMY-12689090%2Fautomatic-tape-dispenser-m-1000-500x500.jpg&imgrefurl=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fautomatic-tape-dispenser-m-1000-8349221891.html&tbnid=ddezen6UqB8RJM&vet=12ahUKEwibjargwK_nAhWO5jgGHWQoBHEQMygCegUIARCPAg..i&docid=x9YBn1vrYr_-HM&w=500&h=500&q=Automatic%20tape%20dispenser&client=firefox-b-d&ved=2ahUKEwibjargwK_nAhWO5jgGHWQoBHEQMygCegUIARCPAg)
+
 **WORKING:**
 Position the tape roll so that it will unwind with the sticky side facing down as the dispenser is pulled backwards. Pull the front end of the tape roll through the slot between the dispenser roller and metal guide. The guide can be held open by pressing down on the extended metal tab.
 
