@@ -1,17 +1,22 @@
-circuit diagram
+*BILL OF MATERIALS*
 
+|SR. NO|PART NAME|MATERIAL with which it is made up of|SPECIFICATIONS of the part|QUANTITY required|FABRICATION PROCESS if needed|
+|----|----------|-----------------------------|----------------|-------------------|---------------------|
+
+
+*CIRCUIT DIAGRAM*
 ![circuit diagram](https://github.com/H-Division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(15).png)
 
 
 
 
-flow chart
+*FLOW CHART*
 
 
 
 ![flow chart](https://github.com/H-Division-2019-2020-Even/Repo-16/blob/master/FLOW%20CHART.png)
 
-FUNCTIONS
+*FUNCTIONS*
 
 |SL NO. |                FUNCTIONS	 |             SPECIFICATIONS|
 |-------|--------------------|----------------------------|
