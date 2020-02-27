@@ -7,14 +7,15 @@ flow chart
 FUNCTIONS
 
  |                FUNCTIONS	 |             SPECIFICATIONS|
+|---------------------------|----------------------------|
 |1.|	Rotation of tape holder|	DC motor rotates the tape holder at 120 rpm speed.|
-2.	Movement of tape	Tape should move forward.
-3.	Rotation of front roller	DC motor2 rotates the front roller.
-4.	Sensing process begins	IR sensor should sense the length (=10cm) of the tape.
-5.	Indication1	The green light indication.
-6.	Cutting	The cutter should cut the tape after Indication1.
-7.	Indicating process complete	IR sensor should sense the cut tape.
-8.	Indication2	The yellow light indication.
-9.	End of tape indication	The IR sensor should sense and give indication when the tape is about to end.
-10.	Indication3	Red light on(End of tape)
+|2.|	Movement of tape	|Tape should move forward.|
+|3.|	Rotation of front roller|	DC motor2 rotates the front roller.|
+|4.|	Sensing process begins	|IR sensor should sense the length (=10cm) of the tape.|
+|5.|	Indication1|	The green light indication.|
+|6.	|Cutting	|The cutter should cut the tape after Indication1.|
+|7.|	Indicating process complete|	IR sensor should sense the cut tape.|
+|8.|	Indication2	|The yellow light indication.|
+|9.|	End of tape indication|	The IR sensor should sense and give indication when the tape is about to end.|
+|10.|	Indication3|	Red light on(End of tape)|
 
