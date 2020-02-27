@@ -6,7 +6,7 @@ flow chart
 
 FUNCTIONS
 
- |                FUNCTIONS	 |             SPECIFICATIONS|
+|SL NO. |                FUNCTIONS	 |             SPECIFICATIONS|
 |---------------------------|----------------------------|
 |1.|	Rotation of tape holder|	DC motor rotates the tape holder at 120 rpm speed.|
 |2.|	Movement of tape	|Tape should move forward.|
