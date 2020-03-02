@@ -7,7 +7,7 @@
 |3|IR sensor|- |    |3|
 |4|Indicators |LED|     |3|
 |5|Battery| - | 12V    | 1|
-|6|Butter Paper|- |     |    |
+|6|Butter Paper|- |     |  2  |
 |7|control panel|rubber|     | 1|
 |8|micro controller|arduino mega|AT2560  |1|
 |9|Housing|Acrylic sheet|Tough,High strength  ||
