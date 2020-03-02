@@ -1,14 +1,14 @@
 **BILL OF MATERIALS**
 
-|SR. NO|PART NAME|MATERIAL with which it is made up of|SPECIFICATIONS of the part|QUANTITY required|FABRICATION PROCESS if needed|
-|----|----------|-----------------------------|----------------|-------------------|---------------------|
-|1|Blade|
-|2|DC motor|
-|3|IR sensor|
-|4|Indicators (LED)|
-|5|Battery|
-|6|Butter Paper|
-
+|SR. NO|PART NAME|MATERIAL with which it is made up of|SPECIFICATIONS of the part|QUANTITY required|
+|----|----------|-----------------------------|----------------|-------------------|
+|1|Blade|Metal|   |1|
+|2|DC motor||    |2|
+|3|IR sensor| |    |3|
+|4|Indicators |LED|     |3|
+|5|Battery|  |     | 1|
+|6|Butter Paper| |     |    |
+|7|control panel|rubber|     | 1|
 **CIRCUIT DIAGRAM**
 ![circuit diagram](https://github.com/H-Division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(15).png)
 
