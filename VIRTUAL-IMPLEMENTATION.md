@@ -6,10 +6,11 @@
 |2|DC motor||    |2|
 |3|IR sensor| |    |3|
 |4|Indicators |LED|     |3|
-|5|Battery|  |     | 1|
+|5|Battery|  | 12V    | 1|
 |6|Butter Paper| |     |    |
 |7|control panel|rubber|     | 1|
 |8|micro controller|arduino mega|  |1|
+|Housing|Acrylic sheet|Tough,High strength  ||
 
 **CIRCUIT DIAGRAM**
 ![circuit diagram](https://github.com/H-Division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(15).png)
