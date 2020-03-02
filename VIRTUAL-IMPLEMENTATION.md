@@ -20,7 +20,7 @@
 
 |SL NO. |                FUNCTIONS	 |             SPECIFICATIONS|
 |-------|--------------------|----------------------------|
-|1.|	Rotation of tape holder|	DC motor rotates the tape holder at 120 rpm speed.|
+|1.|	Rotation of tape holder|	DC motor rotates the tape holder.|
 |2.|	Movement of tape	|Tape should move forward.|
 |3.|	Rotation of front roller|	DC motor2 rotates the front roller.|
 |4.|	Sensing process begins	|IR sensor should sense the length (=10cm) of the tape.|
