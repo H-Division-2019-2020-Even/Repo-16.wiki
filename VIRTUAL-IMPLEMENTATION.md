@@ -9,7 +9,7 @@
 |5|Battery|  |     | 1|
 |6|Butter Paper| |     |    |
 |7|control panel|rubber|     | 1|
-
+|8|micro controller|arduino mega|  |1|
 **CIRCUIT DIAGRAM**
 ![circuit diagram](https://github.com/H-Division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(15).png)
 
