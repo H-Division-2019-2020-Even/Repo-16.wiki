@@ -13,7 +13,7 @@
 |9|Housing|Acrylic sheet|Tough,High strength  ||
 
 **CIRCUIT DIAGRAM**
-![circuit diagram](https://github.com/H-Division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(15).png)
+![image](https://github.com/H-Division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(8).png)
 
 
 
