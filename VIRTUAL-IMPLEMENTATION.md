@@ -84,7 +84,9 @@
 
 *MOTOR SIZING*
    No. of DC Motors=2
+
    No of Servo Motor=1
+
 1.Tape roller
   Total mass acting=500gm=0.5kg
   Radius=2cm
