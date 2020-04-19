@@ -123,5 +123,17 @@
 
    Battery Sizing= no. of motors*current supply*no. of hours
 
+
+
+
+
+
+***CODE***
+
+
+
+
+![image](https://github.com/H-Division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(29).png)
+
    So , battery sizing= 3*0.3*4=3.6Ah
 
