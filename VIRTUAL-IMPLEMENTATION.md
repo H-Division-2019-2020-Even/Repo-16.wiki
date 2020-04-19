@@ -82,13 +82,14 @@
 |9.|	End of tape indication|	The IR sensor should sense and give indication when the tape is about to end.|
 |10.|	Indication3|	Red light on(End of tape)|
 
-*MOTOR SIZING*
+
+**MOTOR SIZING**
 
    No. of DC Motors=2
 
    No of Servo Motor=1
 
-1.Tape roller
+*1.Tape roller*
 
   Total mass acting=500gm=0.5kg
 
@@ -98,7 +99,7 @@
 
   Motor sizing=60rpm
 
-2.Roller
+*2.Roller*
 
   Total mass acting=500gm=0.5kg
 
@@ -108,11 +109,11 @@
 
   Motor sizing=60rpm
 
-3.Tape cutting system
+*3.Tape cutting system*
 
   Servo motor will be used.
 
-  *BATTERY SIZING*
+  **BATTERY SIZING**
 
   No. of motors=3
 
