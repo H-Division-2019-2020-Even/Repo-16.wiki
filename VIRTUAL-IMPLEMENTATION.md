@@ -122,6 +122,8 @@
   The machine should work efficiently for 4 hours.
 
    Battery Sizing= no. of motors*current supply*no. of hours
+So , battery sizing= 3*0.3*4=3.6Ah
+
 
 
 
@@ -142,5 +144,5 @@
 
 ![image](https://github.com/H-Division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(30).png)
 
-   So , battery sizing= 3*0.3*4=3.6Ah
+   
 
