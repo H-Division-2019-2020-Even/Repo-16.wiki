@@ -3,11 +3,11 @@
 |SR. NO|PART NAME|MATERIAL with which it is made up of|SPECIFICATIONS of the part|QUANTITY required|
 |----|----------|-----------------------------|----------------|-------------------|
 |1|Blade|Metal|   |1|
-|2|DC motor|-|12V,    |2|
-|3|IR sensor|- |    |2|
-|4|Indicators |LED|     |3|
+|2|DC motor|-|12V,    |1|
+|3|IR sensor|- |    |1|
+|4|Indicators |LED|     |2|
 |5|Battery| - | 12V    | 1|
-|6|Butter Paper|- |     |  2  |
+|6|Butter Paper|- |     |  1  |
 |7|control panel|rubber|     | 1|
 |8|micro controller|arduino mega|AT2560  |1|
 |9|Housing|Acrylic sheet|Tough,High strength  ||
